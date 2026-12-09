@@ -1,6 +1,6 @@
 import type { RefObject, DragEvent, KeyboardEvent } from "react";
 import { QRCodeSVG } from "qrcode.react";
-import { buildJoinUrl, extractPeerId } from "../lib/peerUtils";
+import { buildJoinUrl } from "../lib/peerUtils";
 import { formatBytes } from "../lib/formatUtils";
 import type { ConnStatus, RouteInfo } from "../types/peer";
 import type { ReceivedFile } from "../types/transfer";
