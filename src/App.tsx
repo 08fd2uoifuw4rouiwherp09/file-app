@@ -9,7 +9,7 @@ import {
   type SessionContext,
   createEmptyReceiving,
 } from "./app/sessionContext";
-import { createPeer, connectToPeer, refreshIceServers } from "./app/peerSession";
+import { createPeer, connectToPeer } from "./app/peerSession";
 import { startAuthentication, confirmMatch, rejectMatch } from "./app/authSession";
 import { handleIncoming, sendFile } from "./app/transferSession";
 import { closeConnection, deleteReceivedFile } from "./app/sessionHelpers";
@@ -107,7 +107,7 @@ export default function App() {
     setLogs((prev) => [{ time, msg }, ...prev].slice(0, 50));
   }, []);
 
-  const ctx: SessionContext = useMemo(() => {
+  useMemo(() => {
     const c: SessionContext = {
       setMyId,
       setRemoteId,
